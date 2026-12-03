@@ -37,7 +37,7 @@ from tqdm import tqdm
 # Input orthomosaic and crown shapefile configuration
 orthomosaic_configs = [
     {
-        "raster": "Whole_woods_24_matching_extent.tif",
+        "raster": "Wytham_Woods_Orthomosaic_2024.tif",
         "shapefile": "Training_26_02_02/All_crowns_2025_overlaps_erased3_dissolve2_expanded.shp"
     }
 ]
@@ -46,8 +46,8 @@ orthomosaic_configs = [
 fixed_patch_size = 128
 min_patch_fraction = 1.0
 coverage_min = 0.8
-output_folder = "Whole_woods_24_matching_extent"
-metadata_output = "Whole_woods_24_matching_extent_metadata_erased3_dissolve2.geojson"
+output_folder = "Wytham_Woods_Orthomosaic_2024"
+metadata_output = "Wytham_Woods_Orthomosaic_2024_metadata.geojson"
 
 min_crown_valid_fraction = 0.10
 PNG_WORKERS = max(2, min(16, os.cpu_count() or 4))
