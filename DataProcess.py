@@ -41,6 +41,7 @@ orthomosaic_configs = [
         "shapefile": "Training_26_02_02/All_crowns_2025_overlaps_erased3_dissolve2_expanded.shp"
     }
 ]
+
 # Parameters
 fixed_patch_size = 128
 min_patch_fraction = 1.0

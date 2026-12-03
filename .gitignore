@@ -1,0 +1,35 @@
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+
+# Ignore zipped datasets
+*.zip
+
+# Ignore dataset folders
+TreeCrown_256/
+
+# Ignore DataProcess folders
+DataProcess/
+
+
+# Ignore Weights & Biases experiment logs
+wandb/
+
+# Ignore PyCharm project settings
+.idea/
+*.iml
+
+# Ignore Saved Images
+*.PNG
+
+# Ignore specific plots outputs
+plots/*.png
+plots/*.csv
+plots/
+
+# But still allow:
+!plots/ModelExam.py
+
+# Ignore Keys
+Key
+Key.pub
