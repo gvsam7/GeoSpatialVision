@@ -2,7 +2,7 @@
 
 ## Description
 
-### An end-to-end geospatial computer vision framework for dataset generation, deep learning, prediction, and spatial reconstruction.An end-to-end geospatial computer vision framework for dataset generation, deep learning, prediction, and spatial post-processing.
+### An end-to-end geospatial computer vision framework for dataset generation, deep learning, prediction, and spatial post-processing.
 
 GeospatialVision is a Python-based framework designed to streamline the development and application of deep learning models to large-scale georeferenced imagery. It provides an integrated workflow for transforming raster imagery and vector annotations into structured image datasets, training and evaluating classification models, generating predictions for previously unlabelled regions, and reconstructing spatially explicit outputs for geographic information systems (GIS).
 
