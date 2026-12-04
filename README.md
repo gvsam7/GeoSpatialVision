@@ -12,6 +12,8 @@ Originally developed for tree species mapping from high-resolution UAV orthomosa
 
 ![alt text](https://github.com/gvsam7/GeoSpatialVision/blob/main/Images/Wytham_TreeSpecies_Predicted_Map.PNG)
 
+Images/Wytham_TreeSpecies_Predicted_Map.PNG
+
 ## Workflow
 
 GeospatialVision consists of four interconnected stages:
