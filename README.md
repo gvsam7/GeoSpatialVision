@@ -10,7 +10,7 @@ The framework preserves geospatial information throughout the entire workflow, m
 
 Originally developed for tree species mapping from high-resolution UAV orthomosaics, GeospatialVision is designed around reusable methods that can be adapted to other geospatial image classification applications, including land-cover mapping and environmental monitoring.
 
-![alt text](https://github.com/gvsam7/GeospatialVision/blob/main/Images/Wytham_TreeSpecies_Predicted_Map.PNG)
+![alt text](https://github.com/gvsam7/GeoSpatialVision/blob/main/Images/Wytham_TreeSpecies_Predicted_Map.PNG)
 
 ## Workflow
 
