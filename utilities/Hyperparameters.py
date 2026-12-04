@@ -25,7 +25,7 @@ def arguments():
     parser.add_argument("--architecture", default="resnet18", help="resnet18=ResNet18, resnet50=ResNet50, "
                                                                    "resnet101=ResNet101, efficientnet=EfficientNet,"
                                                                    "densenet=DenseNet, "
-                                                                   "tldensenet=TLDenseNet, vit=ViT, convnext=ConvNext,"
+                                                                   "tldensenet=TLDenseNet, convnext=ConvNext,"
                                                                    "tlconvnext=TLConvNext")
     parser.add_argument("--vit_img_size", type=int, default=128)
     parser.add_argument("--vit_patch_size", type=int, default=16)

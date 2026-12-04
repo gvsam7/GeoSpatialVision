@@ -1,7 +1,5 @@
 import torchvision
 from torch import nn
-import torch
-import torch.nn.functional as F
 import timm
 from models.ResNet import ResNet18, ResNet50, ResNet101, ResNet152
 from models.EfficientNet import EfficientNet

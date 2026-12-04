@@ -1,9 +1,5 @@
 import albumentations as A
 from albumentations.pytorch import ToTensorV2
-import os
-import numpy as np
-import rasterio
-from rasterio.transform import from_bounds
 import json
 from shapely.geometry import mapping
 
