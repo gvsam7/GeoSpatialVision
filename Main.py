@@ -50,9 +50,6 @@ from utilities.Data import DataRetrieve
 from utilities.Config import train_transforms, val_transforms, test_transforms
 from utilities.Networks import networks
 from utilities.Hyperparameters import arguments
-from plots.ModelExam import (
-    parameters, get_predictions
-)
 
 # Load Metadata
 metadata = gpd.read_file("Wytham_Woods_Orthomosaic_2024_metadata.geojson")
@@ -106,12 +103,16 @@ def get_unlabelled_preds(model, loader, device):
     return torch.cat(all_preds, dim=0), all_paths
 
 
+def parameters(model):
+    return sum(p.numel() for p in model.parameters() if p.requires_grad)
+
+
 # Custom Dataset class for unlabelled
 class UnlabelledDataset(Dataset):
     def __init__(self, root_dir, transform=None):
         self.root_dir = root_dir
         self.transform = transform
-        # deterministic order
+        # Deterministic order
         self.image_paths = sorted(
             os.path.join(root_dir, fname)
             for fname in os.listdir(root_dir)
